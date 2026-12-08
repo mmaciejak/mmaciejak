@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Maciej</h1>
 
 <p align="center">
-  <b>3D, AI integration & synthetic data generation</b> · founder of <a href="https://csmx.eu">CSMX</a> · Poznań, Poland
+  <b>AI, 3D, LLM, RAG, Computer Vision, SDG</b> · founder of <a href="https://csmx.eu">CSMX</a> · Poznań, Poland
 </p>
 
 <p align="center">
